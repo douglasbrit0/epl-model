@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:27:48.018253Z",
+  "generated_at": "2026-12-05T14:47:44.509494Z",
   "model_version": "dc-xg-xi0.0025-prior0.5-alpha0.50",
   "rolling": [
     {
@@ -10,11 +10,11 @@
       "market_rps": 0.20837067769111053
     },
     {
-      "window_end": "2026-12-02",
-      "model_log_loss": 0.9911495737611554,
-      "model_rps": 0.20784166370122892,
-      "market_log_loss": 0.9735948154752998,
-      "market_rps": 0.20235073523892988
+      "window_end": "2026-12-03",
+      "model_log_loss": 0.9943207172177673,
+      "model_rps": 0.20702181709267065,
+      "market_log_loss": 0.9774647622574317,
+      "market_rps": 0.20183143281266244
     }
   ],
   "calibration_bins": [
@@ -32,9 +32,9 @@
     },
     {
       "bin": 2,
-      "mean_probability": 0.25471837757919513,
-      "observed_frequency": 0.25,
-      "count": 132
+      "mean_probability": 0.2552114757644758,
+      "observed_frequency": 0.2537313432835821,
+      "count": 134
     },
     {
       "bin": 3,
@@ -44,9 +44,9 @@
     },
     {
       "bin": 4,
-      "mean_probability": 0.4527078458424898,
-      "observed_frequency": 0.4883720930232558,
-      "count": 43
+      "mean_probability": 0.45206648771002417,
+      "observed_frequency": 0.4772727272727273,
+      "count": 44
     },
     {
       "bin": 5,
@@ -73,5 +73,5 @@
       "count": 2
     }
   ],
-  "cumulative_flat_stake_pnl": -89.50000000000001
+  "cumulative_flat_stake_pnl": -90.50000000000001
 }
