@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:29:33.411074Z",
+  "generated_at": "2026-12-14T23:40:25.533183Z",
   "model_version": "dc-xg-xi0.0025-prior0.5-alpha0.50",
   "rolling": [
     {
@@ -10,11 +10,11 @@
       "market_rps": 0.20837067769111053
     },
     {
-      "window_end": "2026-12-06",
-      "model_log_loss": 1.0134859051185148,
-      "model_rps": 0.2077195836458759,
-      "market_log_loss": 1.0096571005756205,
-      "market_rps": 0.20626431169998521
+      "window_end": "2026-12-13",
+      "model_log_loss": 1.0085545468333188,
+      "model_rps": 0.20515446461803868,
+      "market_log_loss": 1.0114203560901864,
+      "market_rps": 0.2059686186451985
     }
   ],
   "calibration_bins": [
@@ -26,39 +26,39 @@
     },
     {
       "bin": 1,
-      "mean_probability": 0.15904662058823577,
-      "observed_frequency": 0.0625,
-      "count": 16
+      "mean_probability": 0.1610230996278611,
+      "observed_frequency": 0.05555555555555555,
+      "count": 18
     },
     {
       "bin": 2,
-      "mean_probability": 0.25435954982549225,
-      "observed_frequency": 0.273972602739726,
-      "count": 146
+      "mean_probability": 0.25380373891382035,
+      "observed_frequency": 0.2641509433962264,
+      "count": 159
     },
     {
       "bin": 3,
-      "mean_probability": 0.3450574809477278,
-      "observed_frequency": 0.3137254901960784,
-      "count": 51
+      "mean_probability": 0.3465546173526663,
+      "observed_frequency": 0.3333333333333333,
+      "count": 60
     },
     {
       "bin": 4,
-      "mean_probability": 0.4500679557780403,
-      "observed_frequency": 0.44680851063829785,
-      "count": 47
+      "mean_probability": 0.4505959715387125,
+      "observed_frequency": 0.4583333333333333,
+      "count": 48
     },
     {
       "bin": 5,
-      "mean_probability": 0.538435940308378,
-      "observed_frequency": 0.48148148148148145,
-      "count": 27
+      "mean_probability": 0.538409506984791,
+      "observed_frequency": 0.4838709677419355,
+      "count": 31
     },
     {
       "bin": 6,
-      "mean_probability": 0.637036574224705,
-      "observed_frequency": 0.8571428571428571,
-      "count": 7
+      "mean_probability": 0.6329504236986416,
+      "observed_frequency": 0.875,
+      "count": 8
     },
     {
       "bin": 7,
@@ -73,5 +73,5 @@
       "count": 2
     }
   ],
-  "cumulative_flat_stake_pnl": -78.4
+  "cumulative_flat_stake_pnl": -76.90000000000002
 }
