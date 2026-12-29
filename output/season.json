@@ -1,166 +1,166 @@
 {
-  "generated_at": "2026-12-28T14:56:54.040237Z",
+  "generated_at": "2026-12-29T14:05:06.612703Z",
   "model_version": "dc-xg-xi0.0025-prior0.5-alpha0.50",
   "teams": [
     {
       "team": "Arsenal",
-      "p_title": 0.8101,
-      "p_top4": 0.9971,
-      "p_top6": 0.9999,
+      "p_title": 0.7338,
+      "p_top4": 0.9957,
+      "p_top6": 0.9998,
       "p_relegation": 0.0,
-      "exp_points": 81.4221
+      "exp_points": 80.328
     },
     {
       "team": "Manchester City",
-      "p_title": 0.131,
-      "p_top4": 0.9072,
-      "p_top6": 0.9815,
+      "p_title": 0.1917,
+      "p_top4": 0.9462,
+      "p_top6": 0.9902,
       "p_relegation": 0.0,
-      "exp_points": 72.3235
-    },
-    {
-      "team": "Liverpool",
-      "p_title": 0.0291,
-      "p_top4": 0.6969,
-      "p_top6": 0.9023,
-      "p_relegation": 0.0,
-      "exp_points": 67.3641
+      "exp_points": 73.6834
     },
     {
       "team": "Brighton",
-      "p_title": 0.023,
-      "p_top4": 0.6369,
-      "p_top6": 0.8722,
+      "p_title": 0.0482,
+      "p_top4": 0.7885,
+      "p_top6": 0.9488,
       "p_relegation": 0.0,
-      "exp_points": 65.9732
+      "exp_points": 68.3099
+    },
+    {
+      "team": "Liverpool",
+      "p_title": 0.0234,
+      "p_top4": 0.6574,
+      "p_top6": 0.8923,
+      "p_relegation": 0.0,
+      "exp_points": 66.631
     },
     {
       "team": "Leeds United",
-      "p_title": 0.0034,
-      "p_top4": 0.2515,
-      "p_top6": 0.5849,
+      "p_title": 0.0013,
+      "p_top4": 0.1564,
+      "p_top6": 0.4764,
       "p_relegation": 0.0,
-      "exp_points": 60.6942
-    },
-    {
-      "team": "Brentford",
-      "p_title": 0.0016,
-      "p_top4": 0.1961,
-      "p_top6": 0.5076,
-      "p_relegation": 0.0002,
-      "exp_points": 59.2525
-    },
-    {
-      "team": "Chelsea",
-      "p_title": 0.0002,
-      "p_top4": 0.086,
-      "p_top6": 0.2879,
-      "p_relegation": 0.0005,
-      "exp_points": 56.3145
+      "exp_points": 58.8077
     },
     {
       "team": "Aston Villa",
-      "p_title": 0.0005,
-      "p_top4": 0.0849,
-      "p_top6": 0.2851,
-      "p_relegation": 0.0005,
-      "exp_points": 56.1203
+      "p_title": 0.0006,
+      "p_top4": 0.1387,
+      "p_top6": 0.4294,
+      "p_relegation": 0.0001,
+      "exp_points": 58.2502
+    },
+    {
+      "team": "Brentford",
+      "p_title": 0.0002,
+      "p_top4": 0.1305,
+      "p_top6": 0.4283,
+      "p_relegation": 0.0001,
+      "exp_points": 57.9225
+    },
+    {
+      "team": "Chelsea",
+      "p_title": 0.0007,
+      "p_top4": 0.1055,
+      "p_top6": 0.3657,
+      "p_relegation": 0.0001,
+      "exp_points": 57.468
     },
     {
       "team": "Newcastle United",
-      "p_title": 0.0006,
-      "p_top4": 0.0749,
-      "p_top6": 0.2664,
-      "p_relegation": 0.0005,
-      "exp_points": 55.9827
+      "p_title": 0.0,
+      "p_top4": 0.0398,
+      "p_top6": 0.2052,
+      "p_relegation": 0.0008,
+      "exp_points": 54.6896
     },
     {
       "team": "Bournemouth",
-      "p_title": 0.0005,
-      "p_top4": 0.0552,
-      "p_top6": 0.2156,
-      "p_relegation": 0.0006,
-      "exp_points": 55.1241
-    },
-    {
-      "team": "Hull City",
-      "p_title": 0.0,
-      "p_top4": 0.0075,
-      "p_top6": 0.0442,
-      "p_relegation": 0.0093,
-      "exp_points": 49.4227
+      "p_title": 0.0001,
+      "p_top4": 0.0274,
+      "p_top6": 0.1504,
+      "p_relegation": 0.0017,
+      "exp_points": 53.4095
     },
     {
       "team": "Tottenham Hotspur",
       "p_title": 0.0,
-      "p_top4": 0.0033,
-      "p_top6": 0.0232,
-      "p_relegation": 0.0236,
-      "exp_points": 47.4482
+      "p_top4": 0.0067,
+      "p_top6": 0.0488,
+      "p_relegation": 0.0086,
+      "exp_points": 49.4182
+    },
+    {
+      "team": "Hull City",
+      "p_title": 0.0,
+      "p_top4": 0.0054,
+      "p_top6": 0.0453,
+      "p_relegation": 0.0066,
+      "exp_points": 49.2209
     },
     {
       "team": "Nottingham Forest",
       "p_title": 0.0,
-      "p_top4": 0.0016,
-      "p_top6": 0.0189,
-      "p_relegation": 0.0336,
-      "exp_points": 46.878
-    },
-    {
-      "team": "Everton",
-      "p_title": 0.0,
-      "p_top4": 0.0007,
-      "p_top6": 0.0077,
-      "p_relegation": 0.077,
-      "exp_points": 44.336
+      "p_top4": 0.0012,
+      "p_top6": 0.0113,
+      "p_relegation": 0.0413,
+      "exp_points": 45.8173
     },
     {
       "team": "Manchester United",
       "p_title": 0.0,
       "p_top4": 0.0002,
-      "p_top6": 0.0018,
-      "p_relegation": 0.164,
-      "exp_points": 41.7028
+      "p_top6": 0.0042,
+      "p_relegation": 0.1058,
+      "exp_points": 43.0475
+    },
+    {
+      "team": "Everton",
+      "p_title": 0.0,
+      "p_top4": 0.0003,
+      "p_top6": 0.0028,
+      "p_relegation": 0.1265,
+      "exp_points": 42.3007
     },
     {
       "team": "Sunderland",
       "p_title": 0.0,
-      "p_top4": 0.0,
-      "p_top6": 0.0006,
-      "p_relegation": 0.2933,
-      "exp_points": 39.1575
-    },
-    {
-      "team": "Fulham",
-      "p_title": 0.0,
-      "p_top4": 0.0,
-      "p_top6": 0.0001,
-      "p_relegation": 0.2781,
-      "exp_points": 39.0914
+      "p_top4": 0.0001,
+      "p_top6": 0.001,
+      "p_relegation": 0.1519,
+      "exp_points": 41.5914
     },
     {
       "team": "Crystal Palace",
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0001,
-      "p_relegation": 0.4631,
-      "exp_points": 36.9294
+      "p_relegation": 0.4046,
+      "exp_points": 37.4789
+    },
+    {
+      "team": "Fulham",
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_top6": 0.0,
+      "p_relegation": 0.443,
+      "exp_points": 36.8327
     },
     {
       "team": "Coventry City",
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 0.7403,
-      "exp_points": 33.4449
+      "p_relegation": 0.8054,
+      "exp_points": 32.3223
     },
     {
       "team": "Ipswich Town",
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 0.9154,
-      "exp_points": 29.0236
+      "p_relegation": 0.9035,
+      "exp_points": 29.5807
     }
   ],
   "history": [
@@ -2323,6 +2323,186 @@
       "p_top6": 0.0,
       "p_relegation": 0.9154,
       "exp_points": 29.0236
+    },
+    {
+      "matchweek": 17,
+      "team": "Arsenal",
+      "p_title": 0.7338,
+      "p_top4": 0.9957,
+      "p_top6": 0.9998,
+      "p_relegation": 0.0,
+      "exp_points": 80.328
+    },
+    {
+      "matchweek": 17,
+      "team": "Manchester City",
+      "p_title": 0.1917,
+      "p_top4": 0.9462,
+      "p_top6": 0.9902,
+      "p_relegation": 0.0,
+      "exp_points": 73.6834
+    },
+    {
+      "matchweek": 17,
+      "team": "Brighton",
+      "p_title": 0.0482,
+      "p_top4": 0.7885,
+      "p_top6": 0.9488,
+      "p_relegation": 0.0,
+      "exp_points": 68.3099
+    },
+    {
+      "matchweek": 17,
+      "team": "Liverpool",
+      "p_title": 0.0234,
+      "p_top4": 0.6574,
+      "p_top6": 0.8923,
+      "p_relegation": 0.0,
+      "exp_points": 66.631
+    },
+    {
+      "matchweek": 17,
+      "team": "Leeds United",
+      "p_title": 0.0013,
+      "p_top4": 0.1564,
+      "p_top6": 0.4764,
+      "p_relegation": 0.0,
+      "exp_points": 58.8077
+    },
+    {
+      "matchweek": 17,
+      "team": "Aston Villa",
+      "p_title": 0.0006,
+      "p_top4": 0.1387,
+      "p_top6": 0.4294,
+      "p_relegation": 0.0001,
+      "exp_points": 58.2502
+    },
+    {
+      "matchweek": 17,
+      "team": "Brentford",
+      "p_title": 0.0002,
+      "p_top4": 0.1305,
+      "p_top6": 0.4283,
+      "p_relegation": 0.0001,
+      "exp_points": 57.9225
+    },
+    {
+      "matchweek": 17,
+      "team": "Chelsea",
+      "p_title": 0.0007,
+      "p_top4": 0.1055,
+      "p_top6": 0.3657,
+      "p_relegation": 0.0001,
+      "exp_points": 57.468
+    },
+    {
+      "matchweek": 17,
+      "team": "Newcastle United",
+      "p_title": 0.0,
+      "p_top4": 0.0398,
+      "p_top6": 0.2052,
+      "p_relegation": 0.0008,
+      "exp_points": 54.6896
+    },
+    {
+      "matchweek": 17,
+      "team": "Bournemouth",
+      "p_title": 0.0001,
+      "p_top4": 0.0274,
+      "p_top6": 0.1504,
+      "p_relegation": 0.0017,
+      "exp_points": 53.4095
+    },
+    {
+      "matchweek": 17,
+      "team": "Tottenham Hotspur",
+      "p_title": 0.0,
+      "p_top4": 0.0067,
+      "p_top6": 0.0488,
+      "p_relegation": 0.0086,
+      "exp_points": 49.4182
+    },
+    {
+      "matchweek": 17,
+      "team": "Hull City",
+      "p_title": 0.0,
+      "p_top4": 0.0054,
+      "p_top6": 0.0453,
+      "p_relegation": 0.0066,
+      "exp_points": 49.2209
+    },
+    {
+      "matchweek": 17,
+      "team": "Nottingham Forest",
+      "p_title": 0.0,
+      "p_top4": 0.0012,
+      "p_top6": 0.0113,
+      "p_relegation": 0.0413,
+      "exp_points": 45.8173
+    },
+    {
+      "matchweek": 17,
+      "team": "Manchester United",
+      "p_title": 0.0,
+      "p_top4": 0.0002,
+      "p_top6": 0.0042,
+      "p_relegation": 0.1058,
+      "exp_points": 43.0475
+    },
+    {
+      "matchweek": 17,
+      "team": "Everton",
+      "p_title": 0.0,
+      "p_top4": 0.0003,
+      "p_top6": 0.0028,
+      "p_relegation": 0.1265,
+      "exp_points": 42.3007
+    },
+    {
+      "matchweek": 17,
+      "team": "Sunderland",
+      "p_title": 0.0,
+      "p_top4": 0.0001,
+      "p_top6": 0.001,
+      "p_relegation": 0.1519,
+      "exp_points": 41.5914
+    },
+    {
+      "matchweek": 17,
+      "team": "Crystal Palace",
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_top6": 0.0001,
+      "p_relegation": 0.4046,
+      "exp_points": 37.4789
+    },
+    {
+      "matchweek": 17,
+      "team": "Fulham",
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_top6": 0.0,
+      "p_relegation": 0.443,
+      "exp_points": 36.8327
+    },
+    {
+      "matchweek": 17,
+      "team": "Coventry City",
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_top6": 0.0,
+      "p_relegation": 0.8054,
+      "exp_points": 32.3223
+    },
+    {
+      "matchweek": 17,
+      "team": "Ipswich Town",
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_top6": 0.0,
+      "p_relegation": 0.9035,
+      "exp_points": 29.5807
     }
   ]
 }

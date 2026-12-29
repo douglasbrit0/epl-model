@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:56:54.191931Z",
+  "generated_at": "2026-12-29T14:05:06.852608Z",
   "model_version": "dc-xg-xi0.0025-prior0.5-alpha0.50",
   "rolling": [
     {
@@ -10,11 +10,11 @@
       "market_rps": 0.20837067769111053
     },
     {
-      "window_end": "2026-12-21",
-      "model_log_loss": 0.9978281840404993,
-      "model_rps": 0.20282371983377817,
-      "market_log_loss": 0.998595937850045,
-      "market_rps": 0.2033478985642476
+      "window_end": "2026-12-27",
+      "model_log_loss": 1.0017333827818264,
+      "model_rps": 0.20327397961099286,
+      "market_log_loss": 1.001916309450128,
+      "market_rps": 0.20314482635950099
     }
   ],
   "calibration_bins": [
@@ -26,33 +26,33 @@
     },
     {
       "bin": 1,
-      "mean_probability": 0.1574929038703463,
-      "observed_frequency": 0.08,
-      "count": 25
+      "mean_probability": 0.15789366161973722,
+      "observed_frequency": 0.07692307692307693,
+      "count": 26
     },
     {
       "bin": 2,
-      "mean_probability": 0.25384603250386767,
-      "observed_frequency": 0.2631578947368421,
-      "count": 171
+      "mean_probability": 0.25420205996711764,
+      "observed_frequency": 0.26063829787234044,
+      "count": 188
     },
     {
       "bin": 3,
-      "mean_probability": 0.34601219000384204,
-      "observed_frequency": 0.32786885245901637,
-      "count": 61
+      "mean_probability": 0.34710024559499447,
+      "observed_frequency": 0.3384615384615385,
+      "count": 65
     },
     {
       "bin": 4,
-      "mean_probability": 0.45112420457644875,
-      "observed_frequency": 0.4528301886792453,
-      "count": 53
+      "mean_probability": 0.45126802949162453,
+      "observed_frequency": 0.46551724137931033,
+      "count": 58
     },
     {
       "bin": 5,
-      "mean_probability": 0.5396529584860672,
-      "observed_frequency": 0.5,
-      "count": 32
+      "mean_probability": 0.5428551745468615,
+      "observed_frequency": 0.4857142857142857,
+      "count": 35
     },
     {
       "bin": 6,
@@ -73,5 +73,5 @@
       "count": 2
     }
   ],
-  "cumulative_flat_stake_pnl": -81.73000000000002
+  "cumulative_flat_stake_pnl": -81.00000000000001
 }
